@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm **Ali Ahad**, a BS Software Engineering student at Air University with a growing interest in **Web Development**, **Automation**, and **AI/Data Science**. I enjoy turning ideas into live projects using **C++**, **HTML/CSS/JS**, and modern cloud tools like **Netlify**.<br><br>- Portfolio: [ahadsworld.netlify.app](https://ahadsworld.netlify.app)<br>- LinkedIn: [ali-ahad-6736033b7](https://www.linkedin.com/in/ali-ahad-6736033b7)<br>
+I'm **Ali Ahad**, a BS Software Engineering student at Air University with a growing interest in **Web Development**, **Automation**. I enjoy turning ideas into live projects using **C++**, **HTML/CSS/JS**, and modern cloud tools like **Netlify**.<br><br>- Portfolio: [ahadsworld.netlify.app](https://ahadsworld.netlify.app)<br>- LinkedIn: [ali-ahad-6736033b7](https://www.linkedin.com/in/ali-ahad-6736033b7)<br>
 
 
 ## 🌐 Socials:
